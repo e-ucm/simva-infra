@@ -32,8 +32,8 @@ export SIMVA_KAKFA_UI_IMAGE="provectuslabs/kafka-ui"
 export SIMVA_KAKFA_UI_VERSION="v0.7.2"
 
 #SHLINK ADMIN IMAGE
-export SIMVA_SHLINK_ADMIN_IMAGE="ghcr.io/shlinkio/shlink-web-client"
-export SIMVA_SHLINK_ADMIN_VERSION="4.8.1"
+export SIMVA_SHLINK_ADMIN_IMAGE="shlinkio/shlink-web-client"
+export SIMVA_SHLINK_ADMIN_VERSION="4.9"
 
 # Mongoku image
 export SIMVA_MONGOKU_UI_IMAGE="huggingface/mongoku"
